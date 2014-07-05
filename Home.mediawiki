@@ -1,0 +1,39 @@
+__NOTOC__
+Welcome to the BibleTime collaboration and planning area! :-)
+
+= Project management =
+* BibleTime's webpage: http://www.bibletime.info/
+* [http://bugs.bibletime.info/ Bug tracker]
+* [[Development cycle]]
+* [[Release Schedules]]: [[Release Schedules/2.10|2.10]]
+== Communication ==
+* BibleTime's IRC channel: [irc://chat.freenode.net:6667/bibletime #bibletime on freenode.net], [irc://chat.freenode.net:7000/bibletime SSL]<!-- Should be ircs:// instead if mediawiki were to support this -->. (information about [[iTwinkle]] IRC bot)
+* [http://blog.bibletime.info/mailing-lists Mailing lists] ([http://www.crosswire.org/pipermail/bt-devel/ archives]) for developers, translators, packagers etc.
+* Occasional [[meetings]].
+
+== Other ==
+* Detailed [[Development Plan|development plan]] (outdated). See also [[BibleTime1Refactoring|the refactoring page]] (outdated).
+* [[Public Relations]]
+* [[Statistics]]
+
+= Hacking on BibleTime =
+* The source code can be found at [http://gitorious.org/bibletime/bibletime our git repository] (<span style="font-family:monospace">git clone git://gitorious.org/bibletime/bibletime.git</span>).
+* [http://heh.ee/bibletime/ BibleTime Source Code Documentation (Doxygen)]
+* Building BibleTime on [[BuildingBibleTime|Linux/Unix/BSD/Mac]] and [[Building_on_Windows|Windows]]
+* Information on general [[Programming Guidelines|programming guidelines]] for BibleTime.
+* [[Debugging BibleTime]]
+* [[Testing BibleTime]]
+** A list of online [[module repositories]] for BibleTime (i.e. to add as remote sources to the bookshelf manager)
+* [[Translation|Translating BibleTime]]
+* [[Templates|Theming BibleTime]]
+* [[Packaging|Packaging BibleTime]] for Linux distros and other OSes, and information about packages
+* [[Junior Jobs]] - Simple BibleTime development tasks for beginners.
+* [[Releasing BibleTime]] - Release procedures to be taken by the release manager on new releases.
+
+= Documentation =
+* [[Programming Guidelines]] (needs review)
+* C++: [http://cplusplus.com/doc/tutorial/ beginners tutorial], [http://cplusplus.com/reference/ STL reference]
+* [http://crosswire.org/~ghellings/1_6_1classdocs/ Sword library 1.6.1 API]
+* [http://doc.qt.nokia.com/ Qt library documentation]
+* Help using the git DVCS: [http://git-scm.com/documentation], [http://progit.org/book/]
+* [[Recommended literature]] (General programming, C++, Qt etc)
