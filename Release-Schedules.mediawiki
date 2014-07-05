@@ -1,6 +1,5 @@
 This page lists release schedules for individual BibleTime releases. For a development cycle description see [[Development cycle|here]]. For a general description on how to release a new version of BibleTime see [[Releasing BibleTime|this page]].
 
 = Individual release schedules =
-* [[Release Schedules/2.10|BibleTime 2.10]]
-* [[Release Schedules/2.9|BibleTime 2.9]]
-* [[Release Schedules/2.8|BibleTime 2.8]]
+* [[Release Schedules/2.11|BibleTime 2.11]]
+* [https://bibletime.github.io/historic-devel.bibletime.info/wiki/Release_Schedules.html Historical release schedules]
