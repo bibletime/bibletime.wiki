@@ -1,0 +1,9 @@
+This page lists the available text sources on the web that can currently be used with BibleTime. Just add them as libraries to your bookshelf manager.
+
+= Crosswire =
+* [ftp://ftp.crosswire.org/pub/sword/raw Crosswire's official repository]
+* [ftp://ftp.crosswire.org/pub/sword/betaraw Crosswire's repository for beta testers]
+
+= Other repositories =
+* [ftp://ftp.kleinpaste.org/pub/sword A private collection of Karl Kleinpaste]
+* [ftp://ftp.bible.org/sword Home of the New English Translation]
