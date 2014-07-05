@@ -10,7 +10,7 @@ Welcome to the BibleTime collaboration and planning area! :-)
 * [[Release Schedules]]: [[Release Schedules/2.10|2.10]]
 == Communication ==
 * BibleTime's IRC channel: [irc://chat.freenode.net:6667/bibletime #bibletime on freenode.net], [irc://chat.freenode.net:7000/bibletime SSL]<!-- Should be ircs:// instead if mediawiki were to support this -->. (information about [[iTwinkle]] IRC bot)
-* [http://blog.bibletime.info/mailing-lists Mailing lists] ([http://www.crosswire.org/pipermail/bt-devel/ archives]) for developers, translators, packagers etc.
+* [http://bibletime.info/mailing-lists Mailing lists] ([http://www.crosswire.org/pipermail/bt-devel/ archives]) for developers, translators, packagers etc.
 * Occasional [[meetings]].
 
 == Other ==
