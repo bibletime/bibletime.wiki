@@ -29,11 +29,3 @@ Welcome to the BibleTime collaboration and planning area! :-)
 * [[Packaging|Packaging BibleTime]] for Linux distros and other OSes, and information about packages
 * [[Junior Jobs]] - Simple BibleTime development tasks for beginners.
 * [[Releasing BibleTime]] - Release procedures to be taken by the release manager on new releases.
-
-= Documentation =
-* [[Programming Guidelines]] (needs review)
-* C++: [http://cplusplus.com/doc/tutorial/ beginners tutorial], [http://cplusplus.com/reference/ STL reference]
-* [http://crosswire.org/~ghellings/1_6_1classdocs/ Sword library 1.6.1 API]
-* [http://doc.qt.nokia.com/ Qt library documentation]
-* Help using the git DVCS: [http://git-scm.com/documentation], [http://progit.org/book/]
-* [[Recommended literature]] (General programming, C++, Qt etc)
