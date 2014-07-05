@@ -7,31 +7,31 @@ On this page we keep track of websites BibleTime is featured on.
 |-
 |style="padding:0.3em 0.5em;border:thin solid"|'''[http://sourceforge.net/projects/bibletime/ sourceforge.net]'''
 |style="padding:0.3em 0.5em;border:thin solid"|'''2.10.1'''
-|style="padding:0.3em 0.5em;border:thin solid"|[[User:jotik|Jaak]]
+|style="padding:0.3em 0.5em;border:thin solid"|Jaak
 |-
 |style="padding:0.3em 0.5em;border:thin solid"| [https://sourceforge.net/p/bibletime/news sourceforge.net news]
 |style="padding:0.3em 0.5em;border:thin solid"|'''2.10.1'''
-|style="padding:0.3em 0.5em;border:thin solid"|[[User:jotik|Jaak]]
+|style="padding:0.3em 0.5em;border:thin solid"|Jaak
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [https://aur.archlinux.org/packages/bibletime/ aur.archlinux.org] ([https://aur.archlinux.org/packages/bibletime-git/ git version])
 |style="padding:0.1em 0.5em;border:thin solid"|2.9.2
-|style="padding:0.1em 0.5em;border:thin solid"|[[User:SanskritFritz|SanskritFritz]]
+|style="padding:0.1em 0.5em;border:thin solid"|SanskritFritz
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://bibletime.info/ bibletime.info]
 |style="padding:0.1em 0.5em;border:thin solid"|2.10.1
-|style="padding:0.1em 0.5em;border:thin solid"|[[User:Raoul Snyman|Raoul]] ([[User:Tabthorpe|Thomas]], [[User:jotik|Jaak]])
+|style="padding:0.1em 0.5em;border:thin solid"|Raoul (Thomas, Jaak)
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://www.brothersoft.com/bibletime-340539.html Brothersoft]
 |style="padding:0.1em 0.5em;border:thin solid"|2.9.1
-|style="padding:0.1em 0.5em;border:thin solid"|[[User:Eelik|Eeli]]
+|style="padding:0.1em 0.5em;border:thin solid"|Eeli
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://www.brothersoft.com/bibletime-for-linux-340541.html Brothersoft]
 |style="padding:0.1em 0.5em;border:thin solid"|2.8.0
-|style="padding:0.1em 0.5em;border:thin solid"|[[User:Eelik|Eeli]]
+|style="padding:0.1em 0.5em;border:thin solid"|Eeli
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://crosswire.org/index.jsp?section=News crosswire.org News] ([http://crosswire.org/sword/admin/news/ admin])
 |style="padding:0.1em 0.5em;border:thin solid"|2.10.1
-|style="padding:0.1em 0.5em;border:thin solid"|[[User:jotik|Jaak]] ([[User:Mgruner|Martin]], [[User:Tabthorpe|Thomas]], [[User:Garyh|Gary]])
+|style="padding:0.1em 0.5em;border:thin solid"|Jaak (Martin, Thomas, Gary)
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://www.crosswire.org/wiki/Choosing_a_SWORD_program crosswire.org Wiki SWORD Frontends Comparison]
 |style="padding:0.1em 0.5em;border:thin solid"|''irrelevant''
@@ -39,19 +39,19 @@ On this page we keep track of websites BibleTime is featured on.
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://www.facebook.com/bibletime facebook.com]
 |style="padding:0.1em 0.5em;border:thin solid"|''feeds on blog.bibletime.info''
-|style="padding:0.1em 0.5em;border:thin solid"|[[User:Raoul Snyman|Raoul]]
+|style="padding:0.1em 0.5em;border:thin solid"|Raoul
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://floss.pro/bibletime floss.pro]
 |style="padding:0.1em 0.5em;border:thin solid"|''feeds on blog.bibletime.info''
-|style="padding:0.1em 0.5em;border:thin solid"|[[User:Raoul Snyman|Raoul]]
+|style="padding:0.1em 0.5em;border:thin solid"|Raoul
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://freecode.com/projects/bibletime/ freecode.com (previously freshmeat.net)]
 |style="padding:0.1em 0.5em;border:thin solid"|2.6
-|style="padding:0.1em 0.5em;border:thin solid"|[[User:Eelik|Eeli]]
+|style="padding:0.1em 0.5em;border:thin solid"|Eeli
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://git.overlays.gentoo.org/gitweb/?p=user/bibletime.git;a=summary Gentoo Linux overlay]
 |style="padding:0.1em 0.5em;border:thin solid"|2.9.2
-|style="padding:0.1em 0.5em;border:thin solid"|[[User:jotik|Jaak]] ([[User:Mgruner|Martin]], [[User:Tabthorpe|Thomas]])
+|style="padding:0.1em 0.5em;border:thin solid"|Jaak (Martin, Thomas)
 |-
 |style="padding:0.3em 0.5em;border:thin solid"|IRC channel (#bibletime)
 |style="padding:0.3em 0.5em;border:thin solid"|2.10.1
