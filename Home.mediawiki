@@ -5,7 +5,7 @@ Welcome to the BibleTime collaboration and planning area! :-)
 
 = Project management =
 * BibleTime's webpage: http://www.bibletime.info/
-* [http://bugs.bibletime.info/ Bug tracker]
+* [https://github.com/bibletime/bibletime/issues Bug tracker]
 * [[Development cycle]]
 * [[Release Schedules]]: [[Release Schedules/2.10|2.10]]
 == Communication ==
@@ -19,7 +19,9 @@ Welcome to the BibleTime collaboration and planning area! :-)
 * [[Statistics]]
 
 = Hacking on BibleTime =
-* The source code can be found at [http://gitorious.org/bibletime/bibletime our git repository] (<span style="font-family:monospace">git clone git://gitorious.org/bibletime/bibletime.git</span>).
+* The source code can be found at [https://github.com/bibletime/bibletime our git repository]
+** SSH: <span style="font-family:monospace">git clone git@github.com:bibletime/bibletime.git</span>
+** HTTPS: <span style="font-family:monospace">git clone https://github.com/bibletime/bibletime.git</span>
 * [http://heh.ee/bibletime/ BibleTime Source Code Documentation (Doxygen)]
 * Building BibleTime on [[BuildingBibleTime|Linux/Unix/BSD/Mac]] and [[Building_on_Windows|Windows]]
 * Information on general [[Programming Guidelines|programming guidelines]] for BibleTime.
