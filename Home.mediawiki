@@ -25,9 +25,10 @@ Welcome to the BibleTime collaboration and planning area! :-)
 ** HTTPS: <span style="font-family:monospace">git clone https://github.com/bibletime/bibletime.git</span>
 * [http://heh.ee/bibletime/ BibleTime Source Code Documentation (Doxygen)]
 * Building BibleTime on [[BuildingBibleTime|Linux/Unix/BSD/Mac]] and [[Building_on_Windows|Windows]]
-* Information on general [[Programming Guidelines|programming guidelines]] for BibleTime.
-** A list of online [[module repositories]] for BibleTime (i.e. to add as remote sources to the bookshelf manager)
 * [[Translation|Translating BibleTime]]
 * [[Templates|Theming BibleTime]]
 * [[Packaging|Packaging BibleTime]] for Linux distros and other OSes, and information about packages
 * [[Junior Jobs]] - Simple BibleTime development tasks for beginners.
+
+= Miscellaneous =
+* [[Module repositories|A list of online module repositories]] for BibleTime (i.e. to add as remote sources to the bookshelf manager)
