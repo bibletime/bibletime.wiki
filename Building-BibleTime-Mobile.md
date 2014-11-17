@@ -41,7 +41,9 @@ General instruction from Qt are at: http://qt-project.org/doc/qt-5/androidgs.htm
 ** NDK Location: /opt/android-ndk-r10c
 ** Ant executable: /usr/bin/ant
 ** After applying these, check the "Build & Run" tab and check the "Kits, Auto-detected" for:
+
 *** Android for armeabi-v7a (GCC 4.9, Qt 5.3.2)
+
 *** Desktop Qt 5.3.2 GCC 64bit
 
 ##Installing Required Software Sources##
