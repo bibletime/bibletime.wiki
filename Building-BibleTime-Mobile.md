@@ -35,8 +35,14 @@ General instruction from Qt are at: http://qt-project.org/doc/qt-5/androidgs.htm
 
 * Make sure to install the sources
 
-* Open qtcreator from /opt/qt532/Tools/QtCreator/bin/qtcreator. From the 
-
+* Open qtcreator from /opt/qt532/Tools/QtCreator/bin/qtcreator. From the "Tools > Options > Android" dialog, setup:
+** JDK Location: /usr/lib/jvm/java-8-openjdk-amd64
+** SDK Location: /opt/android-sdk-linux
+** NDK Location: /opt/android-ndk-r10c
+** Ant executable: /usr/bin/ant
+** After applying these, check the "Build & Run" tab and check the "Kits, Auto-detected" for:
+*** Android for armeabi-v7a (GCC 4.9, Qt 5.3.2)
+*** Desktop Qt 5.3.2 GCC 64bit
 
 ##Installing Required Software Sources##
 Choose a software source directory such as $HOME/sw. The software sources will be installed as directories in this directory. 
