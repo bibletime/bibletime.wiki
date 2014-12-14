@@ -52,7 +52,7 @@ The C:\bt directory will be used as the parent directory for these libraries. Ch
   * Set the Configuration to All
 * Under Configuration Properties -> General  
   * Set the Character Set to Unicode
-  * Set "Release" in the toolbar as the build type
+* Set "Release" in the toolbar as the build type
 * Compile the zlibstatic project by right clicking on zlibstatic and "Build"
 * Set "Debug" in the toolbar as the build type (optional)
 * Compile the zlibstatic project by right clicking on zlibstatic and "Build"
@@ -92,6 +92,8 @@ After the configure finishes:
 * Open Visual Studio
 * Open solution c:/bt/curl/CURL.sln
 * Right click libcurl and open properties
+* Under Configuration Properties -> General  
+  * Set the Character Set to Unicode
 * Set to "Release" and build the libcurl project.
 * Set to "Debug" and build the libcurl project. (optional)
 
