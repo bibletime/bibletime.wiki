@@ -71,10 +71,7 @@ The C:\bt directory will be used as the parent directory for these libraries. Ch
 
 **Compile clucene**
 * Open the c:\bt\clucene-core\clucene.sln in Visual Studio
-* Right click on clucene-core -> Properties
-  * Set the Configuration to All
-* Under Configuration Properties -> General
-  * Set "Release" in the toolbar as the build type
+* Set "Release" in the toolbar as the build type
 * Compile the clucene-core project by right clicking on ALL_BUILD and "Build"
 * Set "Debug" in the toolbar as the build type (optional)
 * Compile the clucene-core project by right clicking on ALL_BUILD and "Build"
