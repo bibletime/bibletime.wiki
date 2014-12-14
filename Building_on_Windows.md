@@ -99,34 +99,34 @@ After the configure finishes:
 * Set to "Debug" and build the libcurl project. (optional)
 
 ### Sword
-Download Sword (v.1.7.0 or later) from ftp://ftp.crosswire.org/pub/sword/source/
-unpack it into C:\bt.
-Rename the directory to C:\bt\sword
-Copy c:/bt/sword/src/utilfuns/win32/dirent.h to c:/bt/sword/include
-Open cmake-gui
-Point to the Source Code in C:\bt\sword
-Build the binaries in C:\bt\sword-build
-Click Configure and select Visual Studio 11 project files. Ignore the warnings.
-If asked to create C:\bt\sword-build, say OK.
-If not already defined, define the following in cmake-gui.
-CLUCENE_INCLUDE_DIR:PATH=C:/bt/clucene-core/src/core
-CLUCENE_LIBRARY:FILEPATH=C:/bt/clucene-core/bin/Release/clucene-core.lib
-CLUCENE_LIBRARY_DIR:PATH=C:/bt/clucene-core/src/shared
-CURL_CONFIG:PATH:C:/bt/curl/lib/curl_config.h
-CURL_INCLUDE_DIR:PATH=C:/bt/curl/include
-CURL_LIBRARY:FILEPATH=C:/bt/curl/lib/Release/libcurl_imp.lib
-ZLIB_INCLUDE_DIR:PATH=C:/bt/zlib
-ZLIB_LIBRARY:FILEPATH=C:/bt/zlib/Release/zlibstatic.lib
-Add "/DUNICODE /D_UNICODE /DREGEX_MALLOC" to:
-CMAKE_CXX_FLAGS
-CMAKE_C_FLAGS
-Add LIBSWORD_LIBRARY_TYPE=Static
-Click Configure again.
-Click Generate on the main CMake window.
-Open Visual Studio
-Open solution c:/bt/sword-build/libsword.sln
-Set the build to "Release" in the toolbar of studio.
-Right click on the sword_static project and build it.
+* Download Sword (v.1.7.0 or later) from ftp://ftp.crosswire.org/pub/sword/source/
+* unpack it into C:\bt.
+* Rename the directory to C:\bt\sword
+* Copy c:/bt/sword/src/utilfuns/win32/dirent.h to c:/bt/sword/include
+* Open cmake-gui
+* Point to the Source Code in C:\bt\sword
+* Build the binaries in C:\bt\sword-build
+* Click Configure and select Visual Studio 11 project files. Ignore the warnings.
+* If asked to create C:\bt\sword-build, say OK.
+* If not already defined, define the following in cmake-gui.
+  * CLUCENE_INCLUDE_DIR:PATH=C:/bt/clucene-core/src/core
+  * CLUCENE_LIBRARY:FILEPATH=C:/bt/clucene-core/bin/Release/clucene-core.lib
+  * CLUCENE_LIBRARY_DIR:PATH=C:/bt/clucene-core/src/shared
+  * CURL_CONFIG:PATH:C:/bt/curl/lib/curl_config.h
+  * CURL_INCLUDE_DIR:PATH=C:/bt/curl/include
+  * CURL_LIBRARY:FILEPATH=C:/bt/curl/lib/Release/libcurl_imp.lib
+  * ZLIB_INCLUDE_DIR:PATH=C:/bt/zlib
+  * ZLIB_LIBRARY:FILEPATH=C:/bt/zlib/Release/zlibstatic.lib
+* Add "/DUNICODE /D_UNICODE /DREGEX_MALLOC" to:
+  * CMAKE_CXX_FLAGS
+  * CMAKE_C_FLAGS
+* Add LIBSWORD_LIBRARY_TYPE=Static
+* Click Configure again.
+* Click Generate on the main CMake window.
+* Open Visual Studio
+* Open solution c:/bt/sword-build/libsword.sln
+* Set the build to "Release" in the toolbar of studio.
+* Right click on the sword_static project and build it.
 
 ## Create BibleTime, debug and release builds
 ### Install Microsoft Redistributable Library
