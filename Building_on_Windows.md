@@ -57,27 +57,30 @@ Set "Release" in the toolbar as the build type
 Compile the zlibstatic project by right clicking on zlibstatic and "Build"
 Set "Debug" in the toolbar as the build type (optional)
 Compile the zlibstatic project by right clicking on zlibstatic and "Build"
+
 ### Clucene
-Download and unpack clucene-core to C:\bt from https://sourceforge.net/projects/clucene/. I used clucene-core.2.3.3.4.
-Rename the directory to C:\bt\clucene-core
-Open cmake-gui
-Point its source directory to C:\bt\clucene-core
-Point its binary directory to C:\bt\clucene-core
-Add Entry for ZLIB_INCLUDE_DIR=C:\bt\zlib
-Add Entry for ZLIB_LIBRARY=C:\bt\zlib\Release\zlibstatic.lib
-Click Configure and choose Visual Studio 11.
-Click Configure again.
-Click Generate on the main CMake window.
-Compile clucene
-Open the c:\bt\clucene-core\clucene.sln in Visual Studio
-Right click on clucene-core -> Properties
-Set the Configuration to All
-Under Configuration Properties -> General
+*Download and unpack clucene-core to C:\bt from https://sourceforge.net/projects/clucene/. I used clucene-core.2.3.3.4.
+*Rename the directory to C:\bt\clucene-core
+*Open cmake-gui
+*Point its source directory to C:\bt\clucene-core
+*Point its binary directory to C:\bt\clucene-core
+*Add Entry for ZLIB_INCLUDE_DIR=C:\bt\zlib
+*Add Entry for ZLIB_LIBRARY=C:\bt\zlib\Release\zlibstatic.lib
+*Click Configure and choose Visual Studio 11.
+*Click Configure again.
+*Click Generate on the main CMake window.
+
+**Compile clucene**
+*Open the c:\bt\clucene-core\clucene.sln in Visual Studio
+*Right click on clucene-core -> Properties
+*Set the Configuration to All
+*Under Configuration Properties -> General
 Set the Platform Toolset property to Visual Studio 2012 – Windows XP (v110_xp).
-Set "Release" in the toolbar as the build type
-Compile the clucene-core project by right clicking on ALL_BUILD and "Build"
-Set "Debug" in the toolbar as the build type (optional)
-Compile the clucene-core project by right clicking on ALL_BUILD and "Build"
+*Set "Release" in the toolbar as the build type
+*Compile the clucene-core project by right clicking on ALL_BUILD and "Build"
+*Set "Debug" in the toolbar as the build type (optional)
+*Compile the clucene-core project by right clicking on ALL_BUILD and "Build"
+
 ### Curl
 Download and unpack curl into C:\bt from http://curl.haxx.se/download/ I used 7.33.0.tar.gz
 Rename the directory to C:\bt\curl
