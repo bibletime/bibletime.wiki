@@ -10,7 +10,7 @@ Install Visual Studio Update 4
 http://www.microsoft.com/en-us/download/details.aspx?id=30679
 Download and place inttypes.h into C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include
 http://code.google.com/p/msinttypes/
-NOTE: Use v110_xp option in each project for compatibility with Windows XP. Set instructions below.
+
 ### CMake
 CMake is a build tool used by both BibleTime and some of the libraries below. Make sure you have version 2.8.12 or later.
 Download
@@ -52,7 +52,6 @@ The C:\bt directory will be used as the parent directory for these libraries. Ch
   * Set the Configuration to All
 * Under Configuration Properties -> General  
   * Set the Character Set to Unicode
-  * Set the Platform Toolset property to Visual Studio 2012 – Windows XP (v110_xp).
   * Set "Release" in the toolbar as the build type
 * Compile the zlibstatic project by right clicking on zlibstatic and "Build"
 * Set "Debug" in the toolbar as the build type (optional)
@@ -75,7 +74,6 @@ The C:\bt directory will be used as the parent directory for these libraries. Ch
 * Right click on clucene-core -> Properties
   * Set the Configuration to All
 * Under Configuration Properties -> General
-  * Set the Platform Toolset property to Visual Studio 2012 – Windows XP (v110_xp).
   * Set "Release" in the toolbar as the build type
 * Compile the clucene-core project by right clicking on ALL_BUILD and "Build"
 * Set "Debug" in the toolbar as the build type (optional)
@@ -96,7 +94,6 @@ After the configure finishes:
 * Click Generate on the main CMake window.
 * Open Visual Studio
 * Open solution c:/bt/curl/CURL.sln
-* Ensure "Using Unicode Character Set" and "v110_xp" on libcurl project set as in projects above.
 * Right click libcurl and open properties
 * Set to "Release" and build the libcurl project.
 * Set to "Debug" and build the libcurl project. (optional)
@@ -128,7 +125,6 @@ Click Configure again.
 Click Generate on the main CMake window.
 Open Visual Studio
 Open solution c:/bt/sword-build/libsword.sln
-Add "v110_xp" to sword_static as in projects above.
 Set the build to "Release" in the toolbar of studio.
 Right click on the sword_static project and build it.
 
@@ -176,7 +172,6 @@ Click Configure
 Click Generate on the main CMake window.
 Open Visual Studio
 Open c:/bt/bibletime-release/bibletime.sln (or bibletime-debug)
-Add "v110_xp" to the bibletime project as in projects above.
 Right click Bibletime project and build
 Right click INSTALL project and build
 (Release only) Right click PACKAGE and build
