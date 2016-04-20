@@ -42,11 +42,16 @@ No new features are allowed into trunk. Minor changes to existing features are s
 
 == Stable branch creation ==
 A new stable branch is created from the master branch, and the master branch will be unfrozen. Here's the procedure:
-{{CommandLine|Stable branch creation example for 2.8 with git|<nowiki>cd /path/to/bibletime.git
+
+```
 git co master
-git branch stable-2.8</nowiki>}}
+git branch stable-2.8
+```
+
 Now changes to the new branch can be made. Finally, while still having the new branch checked out it has to be pushed (published) to the remote repository:
-{{CommandLine|Stable branch publishing example for 2.8 with git|<nowiki>git push origin stable-2.8</nowiki>}}
+```
+git push origin stable-2.8
+```
 
 == String freeze ==
 In addition to the restrictions of a feature freeze, no changes to translatable strings are allowed. When entering the string freeze, translators are notified.
