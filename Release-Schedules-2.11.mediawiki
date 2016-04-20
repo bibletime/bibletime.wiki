@@ -1,0 +1,31 @@
+This is the release schedule for BibleTime 2.11. The schedule was loosely based on the [[Development cycle]], shortened because of is pressure to release after a long pause.
+
+{|border="1" style="border: 2px solid black; border-collapse:collapse" cellpadding="3"
+!Week of the year 2016
+!Description
+!Status
+|-
+|Week 16
+|
+*[[Development cycle#Feature freeze|Feature freeze]]
+*Release of Beta
+| TODO
+|-
+|Week 17
+|
+*[[Development cycle#Stable branch creation|Stable branch creation]]
+*[[Development cycle#String freeze|String freeze]] in stable branch
+*Release of RC 1 from stable branch
+| TODO
+|-
+|Week 18
+|
+*Release of RC 2 from stable branch
+| TODO
+|-
+|Week 19
+|
+*Full release from stable branch
+*Praise and party
+| TODO
+|}
