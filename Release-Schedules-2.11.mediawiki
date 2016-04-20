@@ -1,4 +1,4 @@
-This is the release schedule for BibleTime 2.11. The schedule was loosely based on the [[Development cycle]], shortened because of is pressure to release after a long pause.
+This is the release schedule for BibleTime 2.11. The schedule was loosely based on the [[Development cycle]], shortened because of pressure to release after a long pause.
 
 {|border="1" style="border: 2px solid black; border-collapse:collapse" cellpadding="3"
 !Week of the year 2016
