@@ -72,9 +72,9 @@ git push origin stable-2.9 v2.9.2
 
 Please make sure not to commit a `/CMakeLists.txt` with the `BT_VERSION_BUILD` line active, or the translations with the obsolete strings removed.
 
-# Step 5. Upload the archive to SourceForge
+# Step 5. Upload the archive to github
 
-The archive should be uploaded into the folder `BibleTime 2/BibleTime 2 source code/`.
+The archive should be uploaded to the relevant tag at https://github.com/bibletime/bibletime/releases.
 
 If releasing a new stable version, the uploaded archive should be made the default download target for platforms for which no binaries are provided (i.e. currently all except Windows and Mac).
 
@@ -130,7 +130,7 @@ Notable changes since <OLD VERSION>:
 
 ```
 Source code for BibleTime <NEW VERSION> can be found at:
-  http://sourceforge.net/projects/bibletime/files/
+  https://github.com/bibletime/bibletime/releases
 
 <DETAILS OUTPUT FROM ./archive.sh>
 
