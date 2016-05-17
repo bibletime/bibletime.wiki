@@ -12,7 +12,7 @@ Welcome to the BibleTime collaboration and planning area! :-)
 
 == Communication ==
 * BibleTime's IRC channel: [irc://chat.freenode.net:6667/bibletime #bibletime on freenode.net], [irc://chat.freenode.net:7000/bibletime SSL]<!-- Should be ircs:// instead if mediawiki were to support this -->. (information about [[iTwinkle]] IRC bot)
-* [http://bibletime.info/mailing-lists Mailing lists] ([http://www.crosswire.org/pipermail/bt-devel/ archives]) for developers, translators, packagers etc.
+* The [http://www.crosswire.org/pipermail/bt-devel/ bt-devel] mailing list for developers, translators, packagers etc.
 * Occasional [[meetings]].
 
 == Other ==
