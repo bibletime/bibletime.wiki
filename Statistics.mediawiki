@@ -9,12 +9,8 @@
 
 = Development =
 * [https://github.com/bibletime/bibletime/graphs GitHub graphs]
-* [https://sourceforge.net/project/stats/detail.php?group_id=954&ugn=bibletime&mode=12months&type=svn Old SourceForge Subversion statistics]
 * [http://www.ohloh.net/p/bibletime/analyses/latest Ohloh code statistics]
 * [http://www.ohloh.net/p/bibletime/contributors Ohloh developer statistics]
-
-= Bugs =
-* [https://sourceforge.net/project/stats/detail.php?group_id=954&ugn=bibletime&mode=12months&type=tracker Old SourceForge tracker statistics]
 
 = See also =
 * [[Public Relations]]
