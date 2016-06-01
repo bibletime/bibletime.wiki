@@ -2,4 +2,4 @@ This page is supposed to describe how to use our toolchain to manage translation
 
 ### Prerequisites
 
-You need a locally installed and configured [[transifex client][http://docs.transifex.com/client/]]
+You need a locally installed and configured [[http://docs.transifex.com/client/][transifex client]].
