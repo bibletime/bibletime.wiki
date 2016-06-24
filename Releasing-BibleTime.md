@@ -1,3 +1,8 @@
+# Things to check before release
+Here are some easy to miss things which should be verified before each release.
+* Documentation should be up-of-date
+* All "Tips of the Day" should be up-to-date
+
 # Step 1. Do the release commit
 
 **NB! For safety, do not push yet!**
