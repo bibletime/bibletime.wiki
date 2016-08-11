@@ -1,21 +1,29 @@
-On this page we keep track of websites BibleTime is featured on.
+On this page we keep track of online locations BibleTime is featured on.
 
 {|border="0" style="border:medium solid;border-collapse:collapse"
 !style="padding:0.1em 0.5em"|Website:
 !style="padding:0.1em 0.5em"|BT version:<br/>Stable (Testing):
 !style="padding:0.1em 0.5em"|Person(s)<br/>responsible:
 |-
+|style="padding:0.3em 0.5em;border:thin solid"|'''[https://github.com/bibletime/bibletime/releases github.com]'''
+|style="padding:0.3em 0.5em;border:thin solid"|'''2.10.1''' (2.11_rc2)
+|style="padding:0.3em 0.5em;border:thin solid"|Jaak
+|-
+|style="padding:0.1em 0.5em;border:thin solid"|'''[http://bibletime.info/ bibletime.info]''' ([https://github.com/bibletime/bibletime.github.io github])
+|style="padding:0.1em 0.5em;border:thin solid"|2.10.1 (2.11_rc2)
+|style="padding:0.1em 0.5em;border:thin solid"|Martin (Jaak)
+|-
+|style="padding:0.3em 0.5em;border:thin solid"|'''IRC channel (#bibletime @ Freenode)'''
+|style="padding:0.3em 0.5em;border:thin solid"|2.10.1 (2.11_rc2)
+|style="padding:0.3em 0.5em;border:thin solid"|The #bibletime channel admins
+|-
 |style="padding:0.3em 0.5em;border:thin solid"|'''[http://sourceforge.net/projects/bibletime/ sourceforge.net]'''
-|style="padding:0.3em 0.5em;border:thin solid"|'''2.10.1''' (2.11_rc1)
+|style="padding:0.3em 0.5em;border:thin solid"|'''2.10.1''' (2.11_rc2)
 |style="padding:0.3em 0.5em;border:thin solid"|Jaak
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [https://aur.archlinux.org/packages/bibletime/ aur.archlinux.org] ([https://aur.archlinux.org/packages/bibletime-git/ git version])
 |style="padding:0.1em 0.5em;border:thin solid"|2.9.2
 |style="padding:0.1em 0.5em;border:thin solid"|SanskritFritz
-|-
-|style="padding:0.1em 0.5em;border:thin solid"| [http://bibletime.info/ bibletime.info]
-|style="padding:0.1em 0.5em;border:thin solid"|2.10.1
-|style="padding:0.1em 0.5em;border:thin solid"|Raoul (Thomas, Jaak)
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://www.brothersoft.com/bibletime-340539.html Brothersoft]
 |style="padding:0.1em 0.5em;border:thin solid"|2.9.1
@@ -46,12 +54,8 @@ On this page we keep track of websites BibleTime is featured on.
 |style="padding:0.1em 0.5em;border:thin solid"|Eeli
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://git.overlays.gentoo.org/gitweb/?p=user/bibletime.git;a=summary Gentoo Linux overlay]
-|style="padding:0.1em 0.5em;border:thin solid"|2.10.1 (2.11_rc1)
+|style="padding:0.1em 0.5em;border:thin solid"|2.10.1 (2.11_rc2, 9999 live git ebuild)
 |style="padding:0.1em 0.5em;border:thin solid"|Jaak (Martin, Thomas)
-|-
-|style="padding:0.3em 0.5em;border:thin solid"|IRC channel (#bibletime)
-|style="padding:0.3em 0.5em;border:thin solid"|2.10.1
-|style="padding:0.3em 0.5em;border:thin solid"|The #bibletime channel admins
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://linux.softpedia.com/get/Utilities/BibleTime-2370.shtml linux.softpedia.com]
 |style="padding:0.1em 0.5em;border:thin solid"|2.9.1
