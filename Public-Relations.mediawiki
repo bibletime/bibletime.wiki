@@ -6,7 +6,7 @@ On this page we keep track of online locations BibleTime is featured on.
 !style="padding:0.1em 0.5em"|Person(s)<br/>responsible:
 |-
 |style="padding:0.3em 0.5em;border:thin solid"|'''[https://github.com/bibletime/bibletime/releases github.com]'''
-|style="padding:0.3em 0.5em;border:thin solid"|'''2.10.1''' (2.11_rc2)
+|style="padding:0.3em 0.5em;border:thin solid"|2.10.1 (2.11_rc2)
 |style="padding:0.3em 0.5em;border:thin solid"|Jaak
 |-
 |style="padding:0.1em 0.5em;border:thin solid"|'''[http://bibletime.info/ bibletime.info]''' ([https://github.com/bibletime/bibletime.github.io github])
@@ -18,7 +18,7 @@ On this page we keep track of online locations BibleTime is featured on.
 |style="padding:0.3em 0.5em;border:thin solid"|The #bibletime channel admins
 |-
 |style="padding:0.3em 0.5em;border:thin solid"|'''[http://sourceforge.net/projects/bibletime/ sourceforge.net]'''
-|style="padding:0.3em 0.5em;border:thin solid"|'''2.10.1''' (2.11_rc2)
+|style="padding:0.3em 0.5em;border:thin solid"|2.10.1 (2.11_rc2)
 |style="padding:0.3em 0.5em;border:thin solid"|Jaak
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [https://aur.archlinux.org/packages/bibletime/ aur.archlinux.org] ([https://aur.archlinux.org/packages/bibletime-git/ git version])
