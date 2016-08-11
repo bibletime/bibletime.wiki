@@ -9,19 +9,19 @@ This is the release schedule for BibleTime 2.11. The schedule was loosely based 
 |
 *[[Development cycle#Feature freeze|Feature freeze]]
 *Release of Beta
-| TODO
+| Released on 23 April 2016
 |-
 |Week 17
 |
 *[[Development cycle#Stable branch creation|Stable branch creation]]
 *[[Development cycle#String freeze|String freeze]] in stable branch
 *Release of RC 1 from stable branch
-| TODO
+| Released on 14 May 2016
 |-
 |Week 18
 |
 *Release of RC 2 from stable branch
-| TODO
+|  Released on 11 August 2016
 |-
 |Week 19
 |
