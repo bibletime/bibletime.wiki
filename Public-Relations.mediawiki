@@ -45,6 +45,10 @@ On this page we keep track of online locations BibleTime is featured on.
 |style="padding:0.1em 0.5em;border:thin solid"|''feeds on blog.bibletime.info''
 |style="padding:0.1em 0.5em;border:thin solid"|Raoul
 |-
+|style="padding:0.1em 0.5em;border:thin solid"| [http://pkgs.fedoraproject.org/cgit/rpms/bibletime.git/ Fedora Project packages]
+|style="padding:0.1em 0.5em;border:thin solid"| 2.11_rc2
+|style="padding:0.1em 0.5em;border:thin solid"|Greg
+|-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://floss.pro/bibletime floss.pro]
 |style="padding:0.1em 0.5em;border:thin solid"|''feeds on blog.bibletime.info''
 |style="padding:0.1em 0.5em;border:thin solid"|Raoul
