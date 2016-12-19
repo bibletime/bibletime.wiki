@@ -85,7 +85,7 @@ If releasing a new stable version, the uploaded archive should be made the defau
 
 # Step 6. Announce the release via mailing lists and websites
 
-New versions of BibleTime should first be announced in the [bt-devel](http://www.crosswire.org/mailman/listinfo/bt-devel) mailing list, immediately followed by an announcement on our website. Only then are announcements to made on IRC (by changing #bibletime topic) and elsewhere. See [[Public Relations]] for the list of other websites which should be updated.
+New versions of BibleTime should first be announced in the [bt-devel](http://www.crosswire.org/mailman/listinfo/bt-devel) mailing list, immediately followed by an announcement on our website. Only then are announcements to made on IRC (by changing #bibletime topic), [Transifex](https://www.transifex.com/bibletime/) and elsewhere. See [[Public Relations]] for the list of other websites which should be updated.
 
 
 ## Announce message template
