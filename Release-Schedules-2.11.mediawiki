@@ -27,5 +27,5 @@ This is the release schedule for BibleTime 2.11. The schedule was loosely based 
 |
 *Full release from stable branch
 *Praise and party
-| TODO
+| RC 2 didn't receive much testing/feedback. Planning to release on evening of December 21.
 |}
