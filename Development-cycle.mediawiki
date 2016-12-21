@@ -58,6 +58,6 @@ git push origin stable-2.8
 In addition to the restrictions of a feature freeze, no changes to translatable strings are allowed. When entering the string freeze, translators are notified.
 
 == Switch Transifex to current branch ==
-Transifex only supports one active branch. That is typically the active stable branch and should be switched after string freeze in a new stable branch. To achieve this, disable the file .tx/config by changing [main] to [mainOFF], which will effectively disable the coniguration. In the new stable branch, change the configuration from [mainOFF] to [main] to make the configuration functional. This is just a safety net to avoid accidential transifex pushes from a wrong branch.
+Transifex only supports one active branch. That is typically the active stable branch and should be switched after string freeze in a new stable branch. To achieve this, disable the file .tx/config in the previous stable branch by changing [main] to [mainOFF], which will effectively disable the configuration. In the new stable branch, change the configuration from [mainOFF] to [main] to make the configuration functional. This is just a safety net to avoid accidential transifex pushes from a wrong branch.
 
 When switching to a new branch, translation sources should immediately be pushed and translators should be informed via an announcement, to let them know about the changes and the timeframe for translation.
