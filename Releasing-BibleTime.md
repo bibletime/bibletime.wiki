@@ -2,6 +2,7 @@
 Here are some easy to miss things which should be verified before each release.
 * Documentation should be up-of-date
 * All "Tips of the Day" should be up-to-date
+* Translations are pulled from Transifex (see [[Translation-Management]]).
 
 # Step 1. Do the release commit
 
