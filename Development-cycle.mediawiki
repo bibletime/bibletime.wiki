@@ -23,9 +23,9 @@ BibleTime will provide two full releases every year. The first of these releases
 |-
 |Month 5, week 0
 |
-*[[Development cycle#Stable branch creation|Stable branch creation]]
-*[[Development cycle#String freeze|String freeze]] in stable branch
-*[[Development cycle#String freeze|Switch transifex to current branch]]
+*[[Development cycle#stable-branch-creation|Stable branch creation]]
+*[[Development cycle#string-freeze|String freeze]] in stable branch
+*[[Development cycle#switch-transifex-to-current-branch|Switch transifex to current branch]]
 *Release of RC 1 from stable branch
 |-
 |Month 5, week 2
