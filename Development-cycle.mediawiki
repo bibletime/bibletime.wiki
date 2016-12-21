@@ -25,7 +25,7 @@ BibleTime will provide two full releases every year. The first of these releases
 |
 *[[Development cycle#stable-branch-creation|Stable branch creation]]
 *[[Development cycle#string-freeze|String freeze]] in stable branch
-*[[Development cycle#switch-transifex-to-current-branch|Switch transifex to current branch]]
+*[[Development cycle#switch-transifex-to-current-branch|Switch transifex to current branch]] and send announcement to all translators to inform them about the changes and the timeframe for translation.
 *Release of RC 1 from stable branch
 |-
 |Month 5, week 2
@@ -59,3 +59,5 @@ In addition to the restrictions of a feature freeze, no changes to translatable 
 
 == Switch Transifex to current branch ==
 Transifex only supports one active branch. That is typically the active stable branch and should be switched after string freeze in a new stable branch. To achieve this, disable the file .tx/config by changing [main] to [mainOFF], which will effectively disable the coniguration. In the new stable branch, change the configuration from [mainOFF] to [main] to make the configuration functional. This is just a safety net to avoid accidential transifex pushes from a wrong branch.
+
+When switching to a new branch, translation sources should immediately be pushed and translators should be informed via an announcement, to let them know about the changes and the timeframe for translation.
