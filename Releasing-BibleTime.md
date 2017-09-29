@@ -1,9 +1,13 @@
 # Things to check before release
 Here are some easy to miss things which should be verified before each release.
+* **Your local repository is up to date!**
 * Documentation should be up-of-date
 * All "Tips of the Day" should be up-to-date
 * Translations are pulled from Transifex (see [[Translation-Management]]).
 * GitHub has your GPG public key you use for signing the release.
+
+# Tips
+* Write release announcements before doing the actual release. Note that these are slightly different for email/webpage/github etc, e.g. you don't need to say "Hello!" for all, Plain text vs HTML vs Markdown.
 
 # Step 1. Do the release commit
 
@@ -67,17 +71,21 @@ Now is the time to test whether BibleTime packaged in the archive builds and run
 
 # Step 4. Push the commit and tag
 
+Please make sure not to commit a `/CMakeLists.txt` with the `BT_VERSION_BUILD` line active, or the translations with the obsolete strings removed.
+
+Use the following commands.
+
 ```
-git push origin master v2.9_beta1
+git push origin master && git push origin v2.12_beta1
 ```
 
 or
 
 ```
-git push origin stable-2.9 v2.9.2
+git push origin stable-2.11 && git push origin v2.11.2
 ```
 
-Please make sure not to commit a `/CMakeLists.txt` with the `BT_VERSION_BUILD` line active, or the translations with the obsolete strings removed.
+Note that while it may be possible to use `git push <remote> <branchname> <tagname>` instead of `git push <remote> <branchname> && git push <remote> <tagname>`, the latter is safer as it does not push the tag if pushing to the remote branch fails (e.g. because it has new commits).
 
 # Step 5. Upload the archive to github
 
