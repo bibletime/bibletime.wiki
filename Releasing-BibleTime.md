@@ -3,6 +3,7 @@ Here are some easy to miss things which should be verified before each release.
 * Documentation should be up-of-date
 * All "Tips of the Day" should be up-to-date
 * Translations are pulled from Transifex (see [[Translation-Management]]).
+* GitHub has your GPG public key you use for signing the release.
 
 # Step 1. Do the release commit
 
