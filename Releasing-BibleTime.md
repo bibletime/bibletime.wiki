@@ -7,7 +7,7 @@ Here are some easy to miss things which should be verified before each release.
 * GitHub has your GPG public key you use for signing the release.
 
 # Tips
-* Write release announcements before doing the actual release. Note that these are slightly different for email/webpage/github etc, e.g. you don't need to say "Hello!" for all, Plain text vs HTML vs Markdown.
+* Write release announcements before doing the actual release. Note that these are slightly different for email/webpage/GitHub etc, e.g. you only need to say "_Hello!_" in some places; plain text vs HTML vs Markdown.
 
 # Step 1. Do the release commit
 
