@@ -4,6 +4,8 @@ This page is supposed to describe how to use our toolchain to manage translation
 
 You need a locally installed and configured [transifex client](http://docs.transifex.com/client/). Your user account needs to have the required privileges for the [bibletime project](https://www.transifex.com/bibletime/bibletime/).
 
+### Pulling current translations from transifex and regenerating the documentation
+
 * Call `tx pull -f` to download the current state of all existing translation files to `i18n`. The -f (force) is
  needed to ensure all files are downloaded. The use of tx timestamp to do the download is not reliable because of
  git timestamps.
@@ -16,6 +18,5 @@ This is required if there have been changes in the source strings / documents.
 
 * Call `make messages howto handbook` to generate current versions of the language source files in `i18n/*/*.pot`.
 * Call `tx push -s` to upload the current source files to transifex to make the strings available to our translators.
-
-### Pulling current translations from transifex and regenerating the documentation
+  You may have to use the -f (force) option to ensure all data is uploaded to Transifex. Before doing this check to make sure that Transifex does not have new data since you last pulled it.
 
