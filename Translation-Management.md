@@ -8,7 +8,7 @@ You need a locally installed and configured [Transifex client](http://docs.trans
 
 * First, remove all current translations: `rm i18n/messages/bibletime_ui_*.ts i18n/handbook/handbook-*.po i18n/howto/howto-*.po`
 * Then pull all translations from Transifex which are at least 25% complete: `tx pull -f -a --minimum-perc=25`
-* Now call `make messages howto handbook` to generate the translation cache and documentation files in the available languages. If you encounter XML errors in the docbook files, you need to fix or remove the offending translation entries directly on Transifex and repeat the process to re-download and regenerate the files until the XML structure is valid. This can happen if tags or entities are misspelled, or if < and > signs are not escaped.
+* Now call `make messages howto handbook` in your build directory to generate the translation cache and documentation files in the available languages. If you encounter XML errors in the docbook files, you need to fix or remove the offending translation entries directly on Transifex and repeat the process to re-download and regenerate the files until the XML structure is valid. This can happen if tags or entities are misspelled, or if < and > signs are not escaped.
 * Git add/rm & commit & push.
 
 ### Pushing current state to Transifex
