@@ -20,10 +20,10 @@ Here are some easy to miss things which should be verified before each release.
    - `    * Released 2.9 beta 1.`
 
 3. Do the commit:
-   - `git add CMakeLists.txt ChangeLog && git commit -m 'Released 2.9 beta 1.'`
+   - `git add CMakeLists.txt ChangeLog && git commit -m 'Released 2.9 beta 1'`
 
 4. Tag and sign the commit (prepend a `v` to the tag name):
-   - `git tag -s -m 'Released 2.9 beta 1.' v2.9_beta1 HEAD`
+   - `git tag -s -m 'Released 2.9 beta 1' v2.9_beta1 HEAD`
 
 # Step 2. Generate archive and calculate checksums
 
