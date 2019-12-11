@@ -47,7 +47,7 @@ git commit -a -m 'whatever'
 
 **Do not push this!**
 
-The following command generates `bibletime-2.9_beta1.tar.xz` and outputs its checksums:
+The following command generates `bibletime-2.9_beta1.tar.xz` and outputs its checksums (**NOTE THESE DOWN** to include them in the release announcement):
 
 ```
 ./archive.sh 2.9_beta1
