@@ -6,15 +6,15 @@ On this page we keep track of online locations BibleTime is featured on.
 !style="padding:0.1em 0.5em"|Person(s)<br/>responsible:
 |-
 |style="padding:0.3em 0.5em;border:thin solid"|'''[https://github.com/bibletime/bibletime/releases github.com]'''
-|style="padding:0.3em 0.5em;border:thin solid"|2.11.2 (3.0 beta 2)
+|style="padding:0.3em 0.5em;border:thin solid"|2.11.2 (3.0 RC 1)
 |style="padding:0.3em 0.5em;border:thin solid"|Jaak
 |-
 |style="padding:0.1em 0.5em;border:thin solid"|'''[http://bibletime.info/ bibletime.info]''' ([https://github.com/bibletime/bibletime.github.io github])
-|style="padding:0.1em 0.5em;border:thin solid"|2.11.2 (3.0 beta 2)
+|style="padding:0.1em 0.5em;border:thin solid"|2.11.2 (3.0 RC 1)
 |style="padding:0.1em 0.5em;border:thin solid"|Jaak
 |-
 |style="padding:0.3em 0.5em;border:thin solid"|'''[http://webchat.freenode.net/?channels=%23bibletime #bibletime @ Freenode]'''
-|style="padding:0.3em 0.5em;border:thin solid"|2.11.2 (3.0 beta 2)
+|style="padding:0.3em 0.5em;border:thin solid"|2.11.2 (3.0 RC 1)
 |style="padding:0.3em 0.5em;border:thin solid"|The #bibletime channel admins
 |-
 |style="padding:0.3em 0.5em;border:thin solid"|'''[http://sourceforge.net/projects/bibletime/ sourceforge.net]'''
@@ -34,7 +34,7 @@ On this page we keep track of online locations BibleTime is featured on.
 |style="padding:0.1em 0.5em;border:thin solid"|Eeli
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://crosswire.org/index.jsp?section=News crosswire.org News] ([http://crosswire.org/sword/admin/news/ admin])
-|style="padding:0.1em 0.5em;border:thin solid"|2.11.2 (3.0 beta 2)
+|style="padding:0.1em 0.5em;border:thin solid"|2.11.2 (3.0 RC 1)
 |style="padding:0.1em 0.5em;border:thin solid"|Jaak (Martin, Thomas, Gary)
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://www.crosswire.org/wiki/Choosing_a_SWORD_program crosswire.org Wiki SWORD Frontends Comparison]
@@ -58,7 +58,7 @@ On this page we keep track of online locations BibleTime is featured on.
 |style="padding:0.1em 0.5em;border:thin solid"|Eeli
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://git.overlays.gentoo.org/gitweb/?p=user/bibletime.git;a=summary Gentoo Linux overlay]
-|style="padding:0.1em 0.5em;border:thin solid"|2.11.2 (3.0 beta 2; 9999 live git ebuild)
+|style="padding:0.1em 0.5em;border:thin solid"|2.11.2 (3.0 RC 1; 9999 live git ebuild)
 |style="padding:0.1em 0.5em;border:thin solid"|Jaak (Martin, Thomas)
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://linux.softpedia.com/get/Utilities/BibleTime-2370.shtml linux.softpedia.com]
