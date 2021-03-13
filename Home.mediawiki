@@ -24,7 +24,7 @@ Welcome to the BibleTime collaboration and planning area! :-)
 * The source code can be found at [https://github.com/bibletime/bibletime our git repository]
 ** SSH: <span style="font-family:monospace">git clone git@github.com:bibletime/bibletime.git</span>
 ** HTTPS: <span style="font-family:monospace">git clone https://github.com/bibletime/bibletime.git</span>
-* [http://heh.ee/bibletime/ BibleTime Source Code Documentation (Doxygen)]
+* [https://bibletime.info/api_docs/ BibleTime Source Code Documentation (Doxygen)]
 * Building BibleTime on [[BuildingBibleTime|Linux/Unix/BSD/Mac]] and [[Building_on_Windows|Windows]]
 * [[Translation|Translating BibleTime]]
 * [[Templates|Theming BibleTime]]
@@ -32,3 +32,4 @@ Welcome to the BibleTime collaboration and planning area! :-)
 
 = Miscellaneous =
 * [[Module repositories|A list of online module repositories]] for BibleTime (i.e. to add as remote sources to the bookshelf manager)
+* [https://bibletime.info/generated_docs/ Latest generated documentation for BibleTime stable branches]
