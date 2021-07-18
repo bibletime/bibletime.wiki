@@ -2,15 +2,10 @@
 * [https://sourceforge.net/project/stats/detail.php?group_id=954&ugn=bibletime&mode=12months&type=prdownload SourceForge downloads]
 * [http://qa.debian.org/popcon.php?package=bibletime Popularity on Debian]
 * [http://popcon.ubuntu.com/ Popularity on Ubuntu] (no direct link available)
-* [http://freshmeat.net/projects/bibletime/date_metrics freshmeat.net statistics]
-* [http://qt-apps.org/content/show.php?action=content&content=119542 qt-apps.org] or [http://opendesktop.org/content/show.php/BibleTime?content=119542 opendesktop.org] (both show score only)
-* [http://alternativeto.net/desktop/bibletime/stats alternativeto.net] (not very active)
-* [http://www.brothersoft.com/bibletime-340539.html Brothersoft] (number of downloads + score, not very active)
+* [http://alternativeto.net/desktop/bibletime/about/ alternativeto.net] (not very active)
 
 = Development =
 * [https://github.com/bibletime/bibletime/graphs GitHub graphs]
-* [http://www.ohloh.net/p/bibletime/analyses/latest Ohloh code statistics]
-* [http://www.ohloh.net/p/bibletime/contributors Ohloh developer statistics]
 
 = See also =
 * [[Public Relations]]
