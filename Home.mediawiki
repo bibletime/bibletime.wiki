@@ -11,10 +11,9 @@ Welcome to the BibleTime collaboration and planning area! :-)
 * [[Release Schedules]]: [[Release Schedule for 2.11|2.11]]
 * [[Releasing BibleTime]] - Release procedures to be taken by the release manager on new releases.
 
-== Communication ==
-* BibleTime's IRC channel: [irc://irc.oftc.net:6667/bibletime #bibletime on irc.oftc.net], [ircs://irc.oftc.net:6697/bibletime TLS]<!-- Should be ircs:// instead if mediawiki were to support this -->.
+== Developer communication ==
+* #bibletime IRC channel on [https://www.oftc.net/ OFTC]
 * The [http://www.crosswire.org/pipermail/bt-devel/ bt-devel] mailing list for developers, translators, packagers etc.
-* Occasional [[meetings]].
 
 == Other ==
 * [[Public Relations]]
