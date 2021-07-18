@@ -1,7 +1,7 @@
 __NOTOC__
 
 = Project management =
-* BibleTime's webpage: http://www.bibletime.info/
+* BibleTime's webpage: https://bibletime.info/
 * [https://github.com/bibletime/bibletime/issues Bug tracker]
 * [[Development cycle]]
 * [[Translation Management]]
@@ -10,7 +10,7 @@ __NOTOC__
 
 == Developer communication ==
 * #bibletime IRC channel on [https://www.oftc.net/ OFTC]
-* The [http://www.crosswire.org/pipermail/bt-devel/ bt-devel] mailing list for developers, translators, packagers etc.
+* The [https://www.crosswire.org/pipermail/bt-devel/ bt-devel] mailing list for developers, translators, packagers etc.
 
 == Other ==
 * [[Public Relations]]
