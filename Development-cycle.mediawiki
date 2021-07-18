@@ -1,8 +1,3 @@
-This page lists our development cycle. Individual release schedules can be found [[Release Schedules|here]].
-
-= Introduction =
-BibleTime will provide two full releases every year. The first of these releases will be done in the end of May, the second release will be done in the end of November, just before Advent.
-
 = Schedule of a development cycle =
 {|border="1" style="border: 2px solid black; border-collapse:collapse" cellpadding="3"
 !Start
