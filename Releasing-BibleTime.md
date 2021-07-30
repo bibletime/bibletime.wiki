@@ -138,12 +138,14 @@ Notable changes since <OLD VERSION>:
 ### Footer
 
 ```
-Source code for BibleTime <NEW VERSION> can be found at:
+The source code for BibleTime <NEW VERSION> can be found at:
   https://github.com/bibletime/bibletime/releases
 
 <DETAILS OUTPUT FROM ./archive.sh>
 
 Mac and Windows versions will also be uploaded soon. :)
+
+Glory be to God and thanks to everyone who contributed to this release!
 
 
 With best regards, and on behalf of the BibleTime team,
