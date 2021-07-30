@@ -76,13 +76,13 @@ Please make sure not to commit a `/CMakeLists.txt` with the `BT_VERSION_BUILD` l
 Use the following commands.
 
 ```
-git push origin master && git push origin v2.12_beta1
+git push origin master v3.1_beta1
 ```
 
 or
 
 ```
-git push origin stable-2.11 && git push origin v2.11.2
+git push origin stable-3.0 v3.0.2
 ```
 
 Note that while it may be possible to use `git push <remote> <branchname> <tagname>` instead of `git push <remote> <branchname> && git push <remote> <tagname>`, the latter is safer as it does not push the tag if pushing to the remote branch fails (e.g. because it has new commits).
