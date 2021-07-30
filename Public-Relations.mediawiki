@@ -6,19 +6,19 @@ On this page we keep track of online locations BibleTime is featured on.
 !style="padding:0.1em 0.5em"|Person(s)<br/>responsible:
 |-
 |style="padding:0.3em 0.5em;border:thin solid"|'''[https://github.com/bibletime/bibletime/releases github.com]'''
-|style="padding:0.3em 0.5em;border:thin solid"|3.0
+|style="padding:0.3em 0.5em;border:thin solid"|3.0.1
 |style="padding:0.3em 0.5em;border:thin solid"|Jaak
 |-
 |style="padding:0.1em 0.5em;border:thin solid"|'''[http://bibletime.info/ bibletime.info]''' ([https://github.com/bibletime/bibletime.github.io github])
-|style="padding:0.1em 0.5em;border:thin solid"|3.0
+|style="padding:0.1em 0.5em;border:thin solid"|3.0.1
 |style="padding:0.1em 0.5em;border:thin solid"|Jaak
 |-
 |style="padding:0.3em 0.5em;border:thin solid"|'''#bibletime @ irc.oftc.net'''
-|style="padding:0.3em 0.5em;border:thin solid"|3.0.0
+|style="padding:0.3em 0.5em;border:thin solid"|3.0.1
 |style="padding:0.3em 0.5em;border:thin solid"|The #bibletime channel admins
 |-
 |style="padding:0.3em 0.5em;border:thin solid"|'''[http://sourceforge.net/projects/bibletime/ sourceforge.net]'''
-|style="padding:0.3em 0.5em;border:thin solid"|3.0
+|style="padding:0.3em 0.5em;border:thin solid"|3.0.1
 |style="padding:0.3em 0.5em;border:thin solid"|Jaak ([https://github.com/bibletime/bibletime/settings/hooks webhook] automatically uploads files, default downloads must be set manually)
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://www.brothersoft.com/bibletime-340539.html Brothersoft]
@@ -29,8 +29,8 @@ On this page we keep track of online locations BibleTime is featured on.
 |style="padding:0.1em 0.5em;border:thin solid"|2.8.0
 |style="padding:0.1em 0.5em;border:thin solid"|Eeli
 |-
-|style="padding:0.1em 0.5em;border:thin solid"| [https://crosswire.org/index.jsp?section=News crosswire.org News] ([https://crosswire.org/sword/admin/news/ admin])
-|style="padding:0.1em 0.5em;border:thin solid"|3.0
+|style="padding:0.1em 0.5em;border:thin solid"| [https://crosswire.org/news/ crosswire.org News] ([https://crosswire.org/sword/admin/news/ admin])
+|style="padding:0.1em 0.5em;border:thin solid"|3.0.1
 |style="padding:0.1em 0.5em;border:thin solid"|Jaak (Martin, Thomas, Gary)
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [https://www.crosswire.org/wiki/Choosing_a_SWORD_program crosswire.org Wiki SWORD Frontends Comparison]
@@ -50,7 +50,7 @@ On this page we keep track of online locations BibleTime is featured on.
 |style="padding:0.1em 0.5em;border:thin solid"|Eeli
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://git.overlays.gentoo.org/gitweb/?p=user/bibletime.git;a=summary Gentoo Linux overlay]
-|style="padding:0.1em 0.5em;border:thin solid"|3.0.0 (9999 live git ebuild)
+|style="padding:0.1em 0.5em;border:thin solid"|3.0.1 (9999 live git ebuild)
 |style="padding:0.1em 0.5em;border:thin solid"|Jaak (Martin, Thomas)
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://linux.softpedia.com/get/Utilities/BibleTime-2370.shtml linux.softpedia.com]
