@@ -15,12 +15,9 @@ Here are some easy to miss things which should be verified before each release.
 
 1.  In `/CMakeLists.txt` Adjust `BT_VERSION_MAJOR`, `BT_VERSION_MINOR` and `BT_VERSION_PATCH` (but do NOT yet set `BT_VERSION_BUILD`).
    -  Values for `BT_VERSION_PATCH` may include a `_rc#` or `_beta#` suffix where `#` is a positive number. 
-2. Add an entry to `/ChangeLog`, e.g:
-   - `2011-09-19 Your Name <your.name@mail.provider.com>`
-   - `    * Released 2.9 beta 1.`
 
 3. Do the commit:
-   - `git add CMakeLists.txt ChangeLog && git commit -m 'Released 2.9 beta 1'`
+   - `git add CMakeLists.txt && git commit -m 'Released 2.9 beta 1'`
 
 4. Tag and sign the commit (prepend a `v` to the tag name):
    - `git tag -s -m 'Released 2.9 beta 1' v2.9_beta1 HEAD`
