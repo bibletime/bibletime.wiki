@@ -5,6 +5,7 @@ Here are some easy to miss things which should be verified before each release.
 * All "Tips of the Day" should be up-to-date
 * Translations are pulled from Transifex (see [[Translation-Management]]).
 * GitHub has your GPG public key you use for signing the release.
+* All required commits have been pushed to GitHub and CI has finished successfully.
 
 # Tips
 * Write release announcements before doing the actual release. Note that these are slightly different for email/webpage/GitHub etc, e.g. you only need to say "_Hello!_" in some places; plain text vs HTML vs Markdown.
