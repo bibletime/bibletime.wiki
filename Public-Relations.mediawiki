@@ -25,7 +25,7 @@ On this page we keep track of online locations BibleTime is featured on.
 |style="padding:0.1em 0.5em;border:thin solid"|3.1.0
 |style="padding:0.1em 0.5em;border:thin solid"|Jaak (Martin, Thomas, Gary)
 |-
-|style="padding:0.1em 0.5em;border:thin solid"| [https://www.crosswire.org/wiki/Choosing_a_SWORD_program crosswire.org Wiki SWORD Frontends Comparison]
+|style="padding:0.1em 0.5em;border:thin solid"| [https://wiki.crosswire.org/Choosing_a_SWORD_program crosswire.org Wiki SWORD Frontends Comparison]
 |style="padding:0.1em 0.5em;border:thin solid"|''irrelevant''
 |style="padding:0.1em 0.5em;border:thin solid"|''unknown''
 |-
