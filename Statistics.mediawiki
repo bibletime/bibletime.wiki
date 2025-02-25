@@ -1,7 +1,6 @@
 = Popularity =
 * [https://sourceforge.net/project/stats/detail.php?group_id=954&ugn=bibletime&mode=12months&type=prdownload SourceForge downloads]
 * [http://qa.debian.org/popcon.php?package=bibletime Popularity on Debian]
-* [http://popcon.ubuntu.com/ Popularity on Ubuntu] (no direct link available)
 * [http://alternativeto.net/desktop/bibletime/about/ alternativeto.net] (not very active)
 
 = Development =
