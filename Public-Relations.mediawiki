@@ -49,10 +49,6 @@ On this page we keep track of online locations BibleTime is featured on.
 |style="padding:0.1em 0.5em;border:thin solid"|2.9.1
 |style="padding:0.1em 0.5em;border:thin solid"|Joachim
 |-
-|style="padding:0.1em 0.5em;border:thin solid"| [http://bibletime.softpedia.com/ bibletime.softpedia.com]
-|style="padding:0.1em 0.5em;border:thin solid"|2.9.1
-|style="padding:0.1em 0.5em;border:thin solid"|Joachim
-|-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://opendesktop.org/content/show.php/BibleTime?content=9880 opendesktop.org (KDE - same as kde-apps.org)]<br/>[http://opendesktop.org/content/show.php/BibleTime?content=119542 opendesktop.org (Qt - same as qt-apps.org)]
 |style="padding:0.1em 0.5em;border:thin solid"|1.6.4 (KDE)<br/>2.6 (Qt)
 |style="padding:0.1em 0.5em;border:thin solid"|Joachim (KDE)<br/>Eeli (Qt)
