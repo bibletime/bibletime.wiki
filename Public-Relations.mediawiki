@@ -38,8 +38,8 @@ On this page we keep track of online locations BibleTime is featured on.
 |style="padding:0.1em 0.5em;border:thin solid"|''unknown''
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://www.facebook.com/bibletime facebook.com]
-|style="padding:0.1em 0.5em;border:thin solid"|''feeds on blog.bibletime.info''
-|style="padding:0.1em 0.5em;border:thin solid"|Raoul
+|style="padding:0.1em 0.5em;border:thin solid"|3.0.0
+|style="padding:0.1em 0.5em;border:thin solid"|Raoul?
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://git.overlays.gentoo.org/gitweb/?p=user/bibletime.git;a=summary Gentoo Linux overlay]
 |style="padding:0.1em 0.5em;border:thin solid"|3.1.0 (9999 live git ebuild)
