@@ -58,8 +58,8 @@ On this page we keep track of online locations BibleTime is featured on.
 |style="padding:0.1em 0.5em;border:thin solid"|Joachim (KDE)<br/>Eeli (Qt)
 |-
 |style="padding:0.1em 0.5em;border:thin solid"| [http://bibletime.uptodown.com/ bibletime.uptodown.com]
-|style="padding:0.1em 0.5em;border:thin solid"|2.9.0
-|style="padding:0.1em 0.5em;border:thin solid"|Unknown (notifications go to info@bibletime.info)
+|style="padding:0.1em 0.5em;border:thin solid"|3.0.2
+|style="padding:0.1em 0.5em;border:thin solid"|Unknown (notifications used to go to info@bibletime.info)
 |}
 
 
