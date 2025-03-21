@@ -9,7 +9,7 @@ __NOTOC__
 
 == Developer communication ==
 * #bibletime IRC channel on [https://www.oftc.net/ OFTC]
-* The [https://www.crosswire.org/pipermail/bt-devel/ bt-devel] mailing list for developers, translators, packagers etc.
+* The [https://crosswire.org/mailman/listinfo/bt-devel bt-devel mailing list] ([https://www.crosswire.org/pipermail/bt-devel/ archive], [https://crosswire.org/mailman/admin/bt-devel admin])
 
 == Other ==
 * [[Public Relations]]
