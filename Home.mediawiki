@@ -17,8 +17,8 @@ __NOTOC__
 
 = Hacking on BibleTime =
 * The source code can be found at [https://github.com/bibletime/bibletime our git repository]
-** SSH: <span style="font-family:monospace">git clone git@github.com:bibletime/bibletime.git</span>
-** HTTPS: <span style="font-family:monospace">git clone https://github.com/bibletime/bibletime.git</span>
+** SSH: <code>git clone git@github.com:bibletime/bibletime.git</code>
+** HTTPS: <code>git clone https://github.com/bibletime/bibletime.git</code>
 * [https://bibletime.info/api_docs/ BibleTime Source Code Documentation (Doxygen)]
 * [[Building on Windows|Building BibleTime on Windows]]
 
