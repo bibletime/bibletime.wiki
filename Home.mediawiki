@@ -1,7 +1,7 @@
 __NOTOC__
 
 = Project management =
-* BibleTime's webpage: https://bibletime.info/
+* [https://bibletime.info/ BibleTime's webpage] ([https://github.com/bibletime/bibletime.github.io code])
 * [https://github.com/bibletime/bibletime/issues Bug tracker]
 * [[Development cycle]]
 * [[Translation Management]]
