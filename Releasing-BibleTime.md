@@ -6,9 +6,12 @@ Here are some easy to miss things which should be verified before each release.
 * Translations are pulled from Transifex (see [[Translation-Management]]).
 * GitHub has your GPG public key you use for signing the release.
 * All required commits have been pushed to GitHub and CI has finished successfully.
+* The release version milestone in GitHub should have no open issues, except issues related to releasing, e.g. such as related to porting and packaging.
+
 
 # Tips
 * Write release announcements before doing the actual release. Note that these are slightly different for email/webpage/GitHub etc, e.g. you only need to say "_Hello!_" in some places; plain text vs HTML vs Markdown.
+
 
 # Step 1. Do the release commit
 
@@ -22,6 +25,7 @@ Here are some easy to miss things which should be verified before each release.
 
 4. Tag and sign the commit (prepend a `v` to the tag name):
    - `git tag -s -m 'Released 2.9 beta 1' v2.9_beta1 HEAD`
+
 
 # Step 2. Generate archive and calculate checksums
 
@@ -57,6 +61,7 @@ Now reset the dummy commit:
 git reset HEAD^
 ```
 
+
 # Step 3. Test the archive
 
 Now is the time to test whether BibleTime packaged in the archive builds and runs. This can be done using distribution-specific means, e.g. by writing a Gentoo ebuild for it. Things to test for:
@@ -66,6 +71,7 @@ Now is the time to test whether BibleTime packaged in the archive builds and run
   - Check whether all translations, pictures etc are present 
 - BibleTime runs properly
 - BibleTime's version number does not contain git revisions 
+
 
 # Step 4. Push the commit and tag
 
@@ -83,71 +89,14 @@ or
 git push --atomic origin stable-3.0 v3.0.2
 ```
 
+
 # Step 5. Upload the archive to github
 
 The archive should be uploaded to the relevant tag at https://github.com/bibletime/bibletime/releases.
 
 If releasing a new stable version, the uploaded archive should be made the default download target for platforms for which no binaries are provided (i.e. currently all except Windows and Mac).
 
-# Step 6. Announce the release via mailing lists and websites
 
-New versions of BibleTime should first be announced in the [bt-devel](http://www.crosswire.org/mailman/listinfo/bt-devel) mailing list, immediately followed by an announcement on our website. Only then are announcements to made on IRC (by changing #bibletime topic), [Transifex](https://www.transifex.com/bibletime/) and elsewhere. See [[Public Relations]] for the list of other websites which should be updated.
+# Step 6. Announce the release
 
-
-## Announce message template
-
-### Prelude
-
-Subject: `BibleTime <NEW VERSION> released!`
-
-```
-Hello!
-```
-
-### Body
-
-#### New series release
-
-```
-The BibleTime team is proud to announce the immediate availability of BibleTime version <NEW VERSION>, which is the first full release in the stable <NEW STABLE SERIES NUMBER> series of BibleTime.
-
-All users of BibleTime are encouraged to upgrade, including users of the BibleTime version <OLD STABLE> series.
-
-Changes since <LAST RC VERSION>:
-  <LIST OF CHANGES>
-
-Notable changes since <OLD STABLE VERSION>:
-  <LIST OF CHANGES>
-```
-
-#### Stable series bugfix release
-
-```
-The BibleTime team is proud to announce the immediate availability of BibleTime version <NEW VERSION> which is the <NEW VERSION PATCH NUMBER> bugfix release in the stable <NEW VERSION MAJOR AND MINOR NUMBER> series of BibleTime.
-
-All users of BibleTime are encouraged to upgrade, especially users still using BibleTime version <VERY OLD VERSION> or earlier.
-
-Notable changes since <OLD VERSION>:
-  <LIST OF CHANGES>
-```
-
-### Footer
-
-```
-The source code for BibleTime <NEW VERSION> can be found at:
-  https://github.com/bibletime/bibletime/releases
-
-<DETAILS OUTPUT FROM ./archive.sh>
-
-Mac and Windows versions will also be uploaded soon. :)
-
-Glory be to God and thanks to everyone who contributed to this release!
-
-
-With best regards, and on behalf of the BibleTime team,
-<YOUR NAME>
-```
-
-# Step 7. Update issues on GitHub
-
-Update versions and milestones on our [issue tracker](https://github.com/bibletime/bibletime/issues). Update any bugs that need to be postponed. 
+After pushing the new release to GitHub, it should first be announced in the [bt-devel](http://www.crosswire.org/mailman/listinfo/bt-devel) mailing list and IRC (by changing #bibletime topic). See [[Public Relations]] for the list of other places which should be updated.
